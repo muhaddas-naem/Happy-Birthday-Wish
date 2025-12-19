@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>শুভ জন্মদিন ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --pink:#ff6b9c;
+  --soft:#fff0f5;
+  --deep:#2d1b2e;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Noto Serif Bengali', serif;
+}
+
+body{
+  background:linear-gradient(180deg,#fff,#ffe4ec);
+  color:var(--deep);
+  overflow-x:hidden;
+}
+
+section{
+  min-height:100vh;
+  padding:60px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.card{
+  background:rgba(255,255,255,0.9);
+  border-radius:22px;
+  padding:45px 28px;
+  max-width:520px;
+  width:100%;
+  box-shadow:0 25px 45px rgba(0,0,0,.1);
+  animation:fadeUp 1s ease forwards;
+}
+
+h1,h2{
+  color:var(--pink);
+  margin-bottom:15px;
+}
+
+p{
+  font-size:1.05rem;
+  line-height:1.9;
+}
+
+.emoji{
+  font-size:2rem;
+  margin:15px 0;
+  animation:pulse 1.5s infinite;
+}
+
+button{
+  margin-top:25px;
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  background:var(--pink);
+  color:#fff;
+  font-size:1rem;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  transform:scale(1.06);
+}
+
+.hidden{
+  display:none;
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(35px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes pulse{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.2);}
+}
+
+/* Floating hearts */
+.heart{
+  position:fixed;
+  bottom:-20px;
+  font-size:20px;
+  animation:float 6s linear infinite;
+  opacity:.4;
+}
+
+@keyframes float{
+  from{transform:translateY(0);}
+  to{transform:translateY(-120vh);}
+}
+</style>
+</head>
+<body>
+
+<!-- SECTION 1 -->
+<section>
+  <div class="card">
+    <h1>শুভ জন্মদিন, আমার ভালোবাসা 💕</h1>
+    <div class="emoji">🎂✨</div>
+    <p>
+      আজকের দিনটা শুধু তোমার জন্মদিন না,<br>
+      আজ আমার জীবনে পাওয়া সবচেয়ে সুন্দর উপহারের দিন।
+    </p>
+    <button onclick="next(1)">এগিয়ে যাই 🤍</button>
+  </div>
+</section>
+
+<!-- SECTION 2 -->
+<section class="hidden" id="s2">
+  <div class="card">
+    <h2>একটা ছোট প্রশ্ন 🤭</h2>
+    <div class="emoji">💌</div>
+    <p>
+      তুমি জানো,<br>
+      আমি প্রতিদিন কাকে সবচেয়ে বেশি মিস করি?
+    </p>
+    <button onclick="next(2)">উত্তর জানি 😊</button>
+  </div>
+</section>
+
+<!-- SECTION 3 -->
+<section class="hidden" id="s3">
+  <div class="card">
+    <h2>হ্যাঁ, তোমাকেই 🥰</h2>
+    <div class="emoji">🫶</div>
+    <p>
+      তুমি আমার দিনের শান্তি,<br>
+      রাতের নিশ্চিন্ত ঘুম।
+    </p>
+    <button onclick="next(3)">আরো একটু… 🌸</button>
+  </div>
+</section>
+
+<!-- SECTION 4 -->
+<section class="hidden" id="s4">
+  <div class="card">
+    <h2>আরেকটা ছোট টাস্ক 😌</h2>
+    <div class="emoji">✨</div>
+    <p>
+      এখন চোখ বন্ধ করে ভাবো,<br>
+      আমরা দুজন একসাথে হাসছি ❤️
+    </p>
+    <button onclick="next(4)">ভাবছি… 😊</button>
+  </div>
+</section>
+
+<!-- SECTION 5 -->
+<section class="hidden" id="s5">
+  <div class="card">
+    <h2>এটাই আমার পৃথিবী 🌍</h2>
+    <div class="emoji">💖</div>
+    <p>
+      আমি সবসময় পারফেক্ট না,<br>
+      কিন্তু তোমাকে ভালোবাসায় আমি ভীষণ সিরিয়াস।
+    </p>
+    <button onclick="next(5)">আরো একটু পড়ো 💞</button>
+  </div>
+</section>
+
+<!-- LETTER SECTION -->
+<section class="hidden" id="s6">
+  <div class="card">
+    <h2>একটু আমার কথা শোনো 🤍</h2>
+    <div class="emoji">💌</div>
+
+    <p>আমার ভালোবাসা,</p>
+
+    <p>
+      আমি হয়তো সবসময় নিখুঁত মানুষটা হতে পারি না,<br>
+      কিন্তু একটা বিষয়ে আমি কখনো দ্বিধায় থাকি না,<br>
+      আমি তোমাকে খুব ভালোবাসি।
+    </p>
+
+    <p>
+      জীবনের প্রতিটা সিদ্ধান্তে,<br>
+      প্রতিটা ঝড়ের সময়,<br>
+      আমি চাই তুমি আমার ওপর বিশ্বাস রাখো।
+    </p>
+
+    <p>
+      আমি সবসময় তোমার পাশে থাকবো,<br>
+      হাতে হাত রেখে,<br>
+      নীরবে হলেও।
+    </p>
+
+    <p>
+      তুমি আমার শক্তি,<br>
+      আমার শান্তি,<br>
+      আর আমার জীবনের সবচেয়ে সুন্দর সত্য।
+    </p>
+
+    <p>
+      যতদিন আমি আছি,<br>
+      তুমি কখনো একা থাকবে না,<br>
+      এই কথাটা মনে রেখো।
+    </p>
+
+    <p style="margin-top:20px;font-weight:600;">
+      ভালোবাসা নিও, সবসময়,
+    </p>
+    <p style="font-weight:600;">
+      তোমারই 🤍
+    </p>
+
+    <button onclick="next(6)">শেষটা দেখি ❤️</button>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="hidden" id="s7">
+  <div class="card">
+    <h1>শুভ জন্মদিন ❤️</h1>
+    <div class="emoji">🎉💍</div>
+    <p>
+      যতদিন জীবন থাকবে,<br>
+      ততদিন এই ভালোবাসাটাও থাকবে।
+    </p>
+    <p style="margin-top:15px;font-weight:600;">
+      Always yours 💕
+    </p>
+  </div>
+</section>
+
+<script>
+function next(n){
+  document.getElementById('s'+(n+1)).classList.remove('hidden');
+  window.scrollBy({top:window.innerHeight,behavior:'smooth'});
+}
+
+/* floating hearts */
+for(let i=0;i<15;i++){
+  let h=document.createElement('div');
+  h.className='heart';
+  h.innerHTML='❤️';
+  h.style.left=Math.random()*100+'vw';
+  h.style.animationDuration=4+Math.random()*4+'s';
+  document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
